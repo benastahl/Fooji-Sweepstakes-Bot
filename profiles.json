@@ -1,0 +1,22 @@
+{
+  "profiles": {
+    "Profile 1": {
+
+      "first_name": "Ayaan",
+      "last_name": "Rupani",
+      "phone_prefix": "",
+      "phone_number": "568206300",
+      "email": "ayaanrupani1@gmail.com",
+
+      "street": "Palm jumeirah frond c, villa c59",
+      "street2": "villa c59",
+      "city": "Dubai",
+
+      "card_number": "4005360010850274",
+      "expiration_month": "09",
+      "expiration_year": "2025",
+      "cvv": "484"
+    }
+  }
+
+}
